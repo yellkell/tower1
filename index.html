@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12131d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2044%2044%22%3E%3Crect%20width%3D%2244%22%20height%3D%2244%22%20rx%3D%228%22%20fill%3D%22%23191926%22%2F%3E%3Cpath%20transform%3D%22translate(4%205)%22%20fill%3D%22%23f0b340%22%20d%3D%22M0%207%2018%200l18%207v6L18%206%200%2013zm0%2010%2018-7%2018%207v6l-18-7-18%207zm0%2010%2018-7%2018%207v6l-18-7-18%207z%22%2F%3E%3C%2Fsvg%3E">
+  <title>TOWER · Graveyard Shift</title>
+  <script type="module" crossorigin src="./assets/index-DQsvYnBU.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CfAkbuWG.css">
+</head>
+<body>
+  <div id="scene-container"></div>
+  <main id="cover">
+    <div class="identity"><svg width="35" height="36" viewBox="0 0 36 36" fill="currentColor" aria-hidden="true"><path d="M0 7 18 0l18 7v6L18 6 0 13zm0 10 18-7 18 7v6l-18-7-18 7zm0 10 18-7 18 7v6l-18-7-18 7z"/></svg>ROOM-SCALE VR</div>
+    <div id="audio-controls">
+      <button id="audio" aria-pressed="true" aria-keyshortcuts="M" type="button"><svg viewBox="0 0 22 18" width="21" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 6h4l5-4v14l-5-4H2Z"/><path class="waves" d="M14 5q4 4 0 8m3-11q7 7 0 14"/><path class="silent" d="m14 6 6 6m0-6-6 6"/></svg><span id="audio-label">Sound on</span></button>
+      <button id="mix-toggle" aria-expanded="false" aria-controls="mix" aria-label="Sound mix" title="Sound mix" type="button">
+        <svg viewBox="0 0 22 22" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M2 5h4m4 0h10M2 11h11m4 0h3M2 17h6m4 0h8"/><circle cx="8" cy="5" r="2"/><circle cx="15" cy="11" r="2"/><circle cx="10" cy="17" r="2"/>
+        </svg>
+      </button>
+      <div id="mix" role="group" aria-labelledby="mix-title" hidden>
+        <div class="mix-head"><b id="mix-title">SOUND MIX</b><button id="mix-reset" type="button">Reset</button></div>
+        <label for="music">Music</label><input id="music" type="range" min="0" max="100" value="55"><span aria-hidden="true"></span>
+        <label for="effects">Effects</label><input id="effects" type="range" min="0" max="100" value="85"><span aria-hidden="true"></span>
+        <label for="ambience">Ambience</label><input id="ambience" type="range" min="0" max="100" value="65"><span aria-hidden="true"></span>
+      </div>
+    </div>
+    <section>
+      <div class="eyebrow"><i></i> GRAVEYARD SHIFT</div>
+      <h1 aria-label="Tower"><svg viewBox="0 0 520 124" fill="currentColor" aria-hidden="true">
+        <g transform="translate(12 2) skewX(-5)" fill-rule="evenodd">
+          <path d="M0 0H88V26H60V120H28V26H0Z"/>
+          <path d="M108 0H169L184 15V105L169 120H108L93 105V15ZM125 27V93H152V27Z"/>
+          <path d="M189 0H220L230 75L243 0H273L286 75L296 0H327L307 120H269L258 63L247 120H209Z"/>
+          <path d="M333 0H410V26H365V47H403V71H365V94H410V120H333Z"/>
+          <path d="M419 0H490L505 15V62L489 77L509 120H474L457 80H451V120H419ZM451 25V55H474V25Z"/>
+        </g>
+      </svg></h1>
+      <p>Clear a <strong>2 × 2 m</strong> space. Start in the centre<br>and face the way you want to walk.</p>
+      <div class="actions">
+        <button id="enter" disabled><svg width="26" height="20" viewBox="0 0 28 20" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 3h18q3 0 3.4 4l.5 7Q27 17 24 17h-5q-2 0-3-2l-1-2q-1-2-2 0l-1 2q-1 2-3 2H4q-3 0-3-3l.6-7Q2 3 5 3Z"/><path d="M6 9h3m10 0h3"/></svg>Enter VR</button>
+        <button id="desktop" disabled>Play on desktop <span aria-hidden="true">→</span></button>
+      </div>
+      <div id="status" role="status">Preparing the room…</div>
+    </section>
+    <footer><b></b> QUEST 3 <span>/</span> <strong id="best">2 TOWERS / 8 FLOORS</strong></footer>
+  </main>
+  <div id="hud" hidden>
+    <div id="readout"></div><div id="objective"></div><div id="dot"></div>
+    <div id="hint"></div>
+    <div id="keys">WASD &nbsp; Walk &nbsp; · &nbsp; Mouse &nbsp; Aim &nbsp; · &nbsp; E &nbsp; Draw / Holster &nbsp; · &nbsp; Click &nbsp; Fire &nbsp; · &nbsp; C &nbsp; Duck &nbsp; · &nbsp; R &nbsp; Restart &nbsp; · &nbsp; Esc &nbsp; Exit</div>
+  </div>
+</body>
+</html>

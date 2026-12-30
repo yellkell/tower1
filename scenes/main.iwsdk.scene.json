@@ -1,0 +1,16 @@
+{
+  "version": "iwsdk.scene.v1",
+  "units": "meters",
+  "components": {},
+  "environment": { "toneMapping": "none", "shadows": false },
+  "resources": {},
+  "nodes": [
+    { "id":"Lookout", "content":{"type":"asset","asset":"lookout"} },
+    { "id":"Sky", "content":{"type":"asset","asset":"sky"} },
+    { "id":"Skyline", "content":{"type":"asset","asset":"skyline"} },
+    { "id":"Gear", "content":{"type":"asset","asset":"gear"} },
+    { "id":"Sentry", "content":{"type":"asset","asset":"sentry"} },
+    { "id":"Crossing", "content":{"type":"asset","asset":"crossing"} }
+  ],
+  "authoring": { "views": [] }
+}
